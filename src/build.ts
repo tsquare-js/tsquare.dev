@@ -250,7 +250,7 @@ if (existsSync("src/openai-apps-challenge.txt")) {
 // only because its host publishes this file, and deleting the file removes it (re-read once a day).
 // Parsed here so a broken file fails the build.
 
-{
+if (existsSync("src/agent-phonebook.json")) {
   const listing = JSON.parse(readFileSync("src/agent-phonebook.json", "utf8"));
   mkdirSync(path.join(OUT, ".well-known"), { recursive: true });
   writeFileSync(path.join(OUT, ".well-known", "agent-phonebook.json"), JSON.stringify(listing, null, 2) + "\n");
