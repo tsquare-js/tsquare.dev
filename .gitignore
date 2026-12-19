@@ -19,6 +19,7 @@
 !/src/*.js
 !/src/*.tsq
 !/src/agent-phonebook.json
+!/src/openai-apps-challenge.txt
 !/src/docs/*.md
 !/examples/*.tsq
 !/assets/*.png
