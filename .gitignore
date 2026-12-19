@@ -18,6 +18,7 @@
 !/src/*.css
 !/src/*.js
 !/src/*.tsq
+!/src/agent-phonebook.json
 !/src/docs/*.md
 !/examples/*.tsq
 !/assets/*.png
