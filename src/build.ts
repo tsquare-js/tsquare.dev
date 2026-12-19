@@ -245,6 +245,17 @@ if (existsSync("src/openai-apps-challenge.txt")) {
   writeFileSync(path.join(OUT, ".well-known", "openai-apps-challenge"), readFileSync("src/openai-apps-challenge.txt", "utf8").trim());
 }
 
+// ── Directory listing: Agent Phonebook ───────────────────────────────────
+// directory.banksyai.com lists the MCP server from /.well-known/agent-phonebook.json: a listing exists
+// only because its host publishes this file, and deleting the file removes it (re-read once a day).
+// Parsed here so a broken file fails the build.
+
+if (existsSync("src/agent-phonebook.json")) {
+  const listing = JSON.parse(readFileSync("src/agent-phonebook.json", "utf8"));
+  mkdirSync(path.join(OUT, ".well-known"), { recursive: true });
+  writeFileSync(path.join(OUT, ".well-known", "agent-phonebook.json"), JSON.stringify(listing, null, 2) + "\n");
+}
+
 // ── Console easter egg: the picture of src/console.tsq, then its source ─
 
 {

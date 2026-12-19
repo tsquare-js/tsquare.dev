@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {
+      "name": "tsquare wireframes",
+      "description": "Draws UI wireframes from a small text language: multi-screen boards with notes and flow arrows.",
+      "endpoint": "https://tsquare.dev/mcp",
+      "protocol": "mcp",
+      "homepage": "https://tsquare.dev",
+      "contact": "support@tsquare.dev"
+    }
+  ]
+}
